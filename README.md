@@ -1,6 +1,6 @@
 # ZeiyoCraft Revamped — unofficial Forge 1.20.1 alpha source port
 
-**Not a compiled mod.** This package is an initial source migration based on ShipHeatRook/ZeiyoCraft-Revamped, commit `dbef41a811b82b4915ed3357e21c999a7260052f`. It targets Minecraft 1.20.1, Forge 47.4.0, Java 17 and official mappings. The preceding 0.1.0 build and local texture fix were compiled and tested by the user. This 0.1.1 package has not itself been compiled or launched. Do not install the ZIP into the mods folder. (Rebuilt via the help of GPT6)
+This package is an initial source migration based on ShipHeatRook/ZeiyoCraft-Revamped, commit `dbef41a811b82b4915ed3357e21c999a7260052f`. It targets Minecraft 1.20.1, Forge 47.4.0, Java 17 and official mappings. The preceding 0.1.0 build and local texture fix were compiled and tested by the user. This 0.1.1 package has not itself been compiled or launched. Do not install the ZIP into the mods folder. (Rebuilt via the help of GPT6)
 
 ## 0.1.1 changes
 
