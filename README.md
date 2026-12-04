@@ -1,6 +1,6 @@
 # ZeiyoCraft Revamped — unofficial Forge 1.20.1 alpha source port
 
-**Not a compiled mod.** This package is an initial source migration based on ShipHeatRook/ZeiyoCraft-Revamped, commit `dbef41a811b82b4915ed3357e21c999a7260052f`. It targets Minecraft 1.20.1, Forge 47.4.0, Java 17 and official mappings. The preceding 0.1.0 build and local texture fix were compiled and tested by the user. This 0.1.1 package has not itself been compiled or launched. Do not install the ZIP into the mods folder.
+**Not a compiled mod.** This package is an initial source migration based on ShipHeatRook/ZeiyoCraft-Revamped, commit `dbef41a811b82b4915ed3357e21c999a7260052f`. It targets Minecraft 1.20.1, Forge 47.4.0, Java 17 and official mappings. The preceding 0.1.0 build and local texture fix were compiled and tested by the user. This 0.1.1 package has not itself been compiled or launched. Do not install the ZIP into the mods folder. (Rebuilt via the help of GPT6)
 
 ## 0.1.1 changes
 
@@ -26,9 +26,3 @@
 - Original ore drops and recipes are preserved, including no added deepslate ore variants. Biome mapping and generation rates require testing in a new world.
 - Original GPL-3.0 LICENSE is included; upstream mods.toml says Academic Free License v3.0. The conflict has not been resolved. Treat this as a private development build until provenance/licensing is confirmed for redistribution. Original credits retained.
 
-## Smoke tests after successful build
-
-Use a disposable Creative world and check the ZeiyoCraft tab, all textures, tool durability/repair, armor visuals and full-set effects. Plant each seed on farmland, grow and harvest with bonemeal, break mature crops, place and consume cakes, craft every recipe category, drink from mugs, and brew the pepper potion. Test ore generation in a newly generated Overworld, Nether and End, then a dedicated server. Check logs for missing models, failed datapack validation and registry errors. Do not install on an existing production world until tested.
-
-Upstream: https://github.com/ShipHeatRook/ZeiyoCraft-Revamped
-Forge development documentation: https://docs.minecraftforge.net/en/1.20.1/gettingstarted/
