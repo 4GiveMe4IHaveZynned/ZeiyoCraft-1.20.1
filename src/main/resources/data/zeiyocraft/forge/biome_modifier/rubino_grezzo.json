@@ -1,0 +1,13 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "minecraft:badlands",
+    "minecraft:desert",
+    "minecraft:eroded_badlands",
+    "minecraft:savanna",
+    "minecraft:warm_ocean",
+    "minecraft:wooded_badlands"
+  ],
+  "features": "zeiyocraft:rubino_grezzo",
+  "step": "underground_ores"
+}

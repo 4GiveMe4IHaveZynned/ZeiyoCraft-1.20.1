@@ -1,0 +1,8 @@
+{
+  "parent": "block/crop",
+  "textures": {
+    "crop": "zeiyocraft:block/tomatocrops_stage_5",
+    "particle": "zeiyocraft:block/tomatocrops_stage_5"
+  },
+  "render_type": "minecraft:cutout"
+}

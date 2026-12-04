@@ -1,0 +1,11 @@
+{
+  "parent": "zeiyocraft:custom/blockchocolatecake_uneaten",
+  "textures": {
+    "all": "zeiyocraft:block/blockchocolatecake_side",
+    "particle": "zeiyocraft:block/blockchocolatecake_side",
+    "side": "zeiyocraft:block/blockchocolatecake_side",
+    "top": "zeiyocraft:block/blockchocolatecake_top",
+    "bottom": "zeiyocraft:block/blockchocolatecake_bottom"
+  },
+  "render_type": "minecraft:cutout"
+}

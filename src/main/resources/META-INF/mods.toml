@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="GPL-3.0 (repository LICENSE; upstream metadata declared AFL-3.0)"
+[[mods]]
+modId="zeiyocraft"
+version="1.20.1-0.1.1-alpha"
+displayName="ZeiyoCraft Revamped (Unofficial 1.20.1 Port)"
+authors="shiph, MCreator; unofficial port"
+displayURL="https://github.com/ShipHeatRook/ZeiyoCraft-Revamped"
+description='''Unofficial work-in-progress migration of ZeiyoCraft Revamped to Forge 1.20.1.'''
+[[dependencies.zeiyocraft]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.zeiyocraft]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="BOTH"

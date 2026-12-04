@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "zeiyocraft:block/electrumblock",
+    "up": "zeiyocraft:block/electrumblock",
+    "north": "zeiyocraft:block/electrumblock",
+    "east": "zeiyocraft:block/electrumblock",
+    "south": "zeiyocraft:block/electrumblock",
+    "west": "zeiyocraft:block/electrumblock",
+    "particle": "zeiyocraft:block/electrumblock"
+  }
+}

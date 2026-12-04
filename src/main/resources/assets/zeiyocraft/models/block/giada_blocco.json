@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "zeiyocraft:block/jadeblock",
+    "up": "zeiyocraft:block/jadeblock",
+    "north": "zeiyocraft:block/jadeblock",
+    "east": "zeiyocraft:block/jadeblock",
+    "south": "zeiyocraft:block/jadeblock",
+    "west": "zeiyocraft:block/jadeblock",
+    "particle": "zeiyocraft:block/jadeblock"
+  }
+}

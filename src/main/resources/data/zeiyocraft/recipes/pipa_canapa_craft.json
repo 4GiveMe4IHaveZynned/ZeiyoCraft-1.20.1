@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "zeiyocraft",
+  "ingredients": [
+    {
+      "item": "zeiyocraft:pipa"
+    },
+    {
+      "item": "zeiyocraft:canapa_item"
+    }
+  ],
+  "result": {
+    "item": "zeiyocraft:pipa_canapa",
+    "count": 1
+  }
+}

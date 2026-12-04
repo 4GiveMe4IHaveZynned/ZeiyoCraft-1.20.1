@@ -1,0 +1,26 @@
+{
+  "replace": false,
+  "values": [
+    "zeiyocraft:acciaio_blocco",
+    "zeiyocraft:alluminio_blocco",
+    "zeiyocraft:alluminio_grezzo",
+    "zeiyocraft:ametista_blocco",
+    "zeiyocraft:ametista_grezza",
+    "zeiyocraft:argento_blocco",
+    "zeiyocraft:argento_grezzo",
+    "zeiyocraft:bronzo_blocco",
+    "zeiyocraft:electrum_blocco",
+    "zeiyocraft:giada_blocco",
+    "zeiyocraft:giada_grezza",
+    "zeiyocraft:madreperla_blocco",
+    "zeiyocraft:madreperla_grezza",
+    "zeiyocraft:onice_blocco",
+    "zeiyocraft:onice_grezzo",
+    "zeiyocraft:rame_blocco",
+    "zeiyocraft:rame_grezzo",
+    "zeiyocraft:rubino_blocco",
+    "zeiyocraft:rubino_grezzo",
+    "zeiyocraft:zaffiro_blocco",
+    "zeiyocraft:zaffiro_grezzo"
+  ]
+}

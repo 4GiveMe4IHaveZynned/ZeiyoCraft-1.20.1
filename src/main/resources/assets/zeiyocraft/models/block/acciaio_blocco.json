@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "zeiyocraft:block/steelblock",
+    "up": "zeiyocraft:block/steelblock",
+    "north": "zeiyocraft:block/steelblock",
+    "east": "zeiyocraft:block/steelblock",
+    "south": "zeiyocraft:block/steelblock",
+    "west": "zeiyocraft:block/steelblock",
+    "particle": "zeiyocraft:block/steelblock"
+  }
+}

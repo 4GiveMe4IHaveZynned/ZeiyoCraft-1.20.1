@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "zeiyocraft:block/nacreore",
+    "up": "zeiyocraft:block/nacreore",
+    "north": "zeiyocraft:block/nacreore",
+    "east": "zeiyocraft:block/nacreore",
+    "south": "zeiyocraft:block/nacreore",
+    "west": "zeiyocraft:block/nacreore",
+    "particle": "zeiyocraft:block/nacreore"
+  }
+}

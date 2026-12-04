@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "zeiyocraft:block/hempcrops_stage_3"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "zeiyocraft:block/barleycrops_stage_7"
+  }
+}

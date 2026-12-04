@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "zeiyocraft:block/tinblock",
+    "up": "zeiyocraft:block/tinblock",
+    "north": "zeiyocraft:block/tinblock",
+    "east": "zeiyocraft:block/tinblock",
+    "south": "zeiyocraft:block/tinblock",
+    "west": "zeiyocraft:block/tinblock",
+    "particle": "zeiyocraft:block/tinblock"
+  }
+}

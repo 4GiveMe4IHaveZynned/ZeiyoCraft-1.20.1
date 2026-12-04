@@ -1,0 +1,12 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "zeiyocraft:block/rottenfleshblock",
+    "up": "zeiyocraft:block/rottenfleshblock",
+    "north": "zeiyocraft:block/rottenfleshblock",
+    "east": "zeiyocraft:block/rottenfleshblock",
+    "south": "zeiyocraft:block/rottenfleshblock",
+    "west": "zeiyocraft:block/rottenfleshblock",
+    "particle": "zeiyocraft:block/rottenfleshblock"
+  }
+}

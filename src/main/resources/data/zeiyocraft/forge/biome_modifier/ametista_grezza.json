@@ -1,0 +1,6 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#minecraft:is_end",
+  "features": "zeiyocraft:ametista_grezza",
+  "step": "underground_ores"
+}

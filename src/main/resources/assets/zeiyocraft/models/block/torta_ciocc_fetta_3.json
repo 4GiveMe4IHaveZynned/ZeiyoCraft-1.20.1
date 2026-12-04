@@ -1,0 +1,12 @@
+{
+  "parent": "zeiyocraft:custom/blockchocolatecake_slice3",
+  "textures": {
+    "all": "zeiyocraft:block/blockchocolatecake_side",
+    "particle": "zeiyocraft:block/blockchocolatecake_side",
+    "side": "zeiyocraft:block/blockchocolatecake_side",
+    "top": "zeiyocraft:block/blockchocolatecake_top",
+    "bottom": "zeiyocraft:block/blockchocolatecake_bottom",
+    "inside": "zeiyocraft:block/blockchocolatecake_inner"
+  },
+  "render_type": "minecraft:cutout"
+}
